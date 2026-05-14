@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #0f0c29, #302b63, #24243e);
+}
+
+.calculator {
+    width: 350px;
+   
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+}
+
+.display {
+    background: rgba(0, 0, 0, 0.2);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: right;
+    margin-bottom: 20px;
+    min-height: 80px;
+}
+
+#previous-operand {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+    height: 20px;
+}
+
+#current-operand {
+    font-size: 2.5rem;
+    overflow: hidden;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    cursor: pointer;
+    font-size: 1.2rem;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 20px 0;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+button:hover { background: rgba(255, 255, 255, 0.2); }
+.span-two { grid-column: span 2; }
+.col-op { background: rgba(255, 165, 0, 0.2); color: #ffa500; }
+.col-eq { background: #ffa500; color: white; font-weight: bold; }
+.col-alt { color: #ff5e5e; }
